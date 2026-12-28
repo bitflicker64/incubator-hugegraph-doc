@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="640" viewBox="0 0 1300 640" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1300" height="640" fill="#ffffff"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start">HA guide: the checks for PD and the Stores now run inside the containers</text><text x="40" y="86" font-size="20" font-weight="400" fill="#475569" text-anchor="start">The new Compose example does not publish their ports, so the old commands do not work with it.</text>
+<text x="210" y="128" font-size="20" font-weight="600" fill="#475569" text-anchor="start">typed on the host</text>
+<text x="790" y="128" font-size="20" font-weight="600" fill="#475569" text-anchor="start">what it reaches</text>
+<rect x="24" y="142" width="1252" height="136" rx="10" fill="#f8fafc"/>
+<text x="44" y="218" font-size="24" font-weight="700" fill="#b42318" text-anchor="start">Old page</text>
+<rect x="210" y="156" width="470" height="48" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="445.0" y="187.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">curl localhost:8620/v1/ready</text>
+<rect x="790" y="156" width="466" height="48" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="1023.0" y="187.0" font-size="20" font-weight="700" fill="#b42318" text-anchor="middle">host port 8620: not published</text>
+<line x1="690" y1="180" x2="765.0" y2="180.0" stroke="#b42318" stroke-width="3"/><polygon points="780,180 765.0,188.0 765.0,172.0" fill="#b42318"/>
+<rect x="210" y="212" width="470" height="48" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="445.0" y="243.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">curl localhost:8520/v1/health</text>
+<rect x="790" y="212" width="466" height="48" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="1023.0" y="243.0" font-size="20" font-weight="700" fill="#b42318" text-anchor="middle">host port 8520: not published</text>
+<line x1="690" y1="236" x2="765.0" y2="236.0" stroke="#b42318" stroke-width="3"/><polygon points="780,236 765.0,244.0 765.0,228.0" fill="#b42318"/>
+<rect x="24" y="294" width="1252" height="136" rx="10" fill="#f8fafc"/>
+<text x="44" y="370" font-size="24" font-weight="700" fill="#067647" text-anchor="start">New page</text>
+<rect x="210" y="308" width="470" height="48" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="445.0" y="339.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">docker compose ... exec -T pd0 curl ...</text>
+<rect x="790" y="308" width="466" height="48" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="1023.0" y="339.0" font-size="20" font-weight="700" fill="#067647" text-anchor="middle">pd0: localhost:8620/v1/ready</text>
+<line x1="690" y1="332" x2="765.0" y2="332.0" stroke="#067647" stroke-width="3"/><polygon points="780,332 765.0,340.0 765.0,324.0" fill="#067647"/>
+<rect x="210" y="364" width="470" height="48" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="445.0" y="395.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">docker compose ... exec -T store0 curl ...</text>
+<rect x="790" y="364" width="466" height="48" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="1023.0" y="395.0" font-size="20" font-weight="700" fill="#067647" text-anchor="middle">store0: localhost:8520/v1/health</text>
+<line x1="690" y1="388" x2="765.0" y2="388.0" stroke="#067647" stroke-width="3"/><polygon points="780,388 765.0,396.0 765.0,380.0" fill="#067647"/>
+<rect x="24" y="446" width="1252" height="136" rx="10" fill="#f8fafc"/>
+<text x="44" y="522" font-size="24" font-weight="700" fill="#475569" text-anchor="start">Same</text>
+<rect x="210" y="460" width="470" height="48" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="445.0" y="491.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">curl localhost:8080/versions</text>
+<rect x="790" y="460" width="466" height="48" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="1023.0" y="491.0" font-size="20" font-weight="700" fill="#0f172a" text-anchor="middle">server0</text>
+<line x1="690" y1="484" x2="765.0" y2="484.0" stroke="#475569" stroke-width="3"/><polygon points="780,484 765.0,492.0 765.0,476.0" fill="#475569"/>
+<rect x="210" y="516" width="470" height="48" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="445.0" y="547.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">curl localhost:8088/about</text>
+<rect x="790" y="516" width="466" height="48" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="1023.0" y="547.0" font-size="20" font-weight="700" fill="#0f172a" text-anchor="middle">hubble</text>
+<line x1="690" y1="540" x2="765.0" y2="540.0" stroke="#475569" stroke-width="3"/><polygon points="780,540 765.0,548.0 765.0,532.0" fill="#475569"/>
+<text x="40" y="618" font-size="20" font-weight="400" fill="#475569" text-anchor="start">The table of published ports has 4 rows instead of 19.</text>
+</svg>
