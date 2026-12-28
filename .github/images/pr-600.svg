@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="470" viewBox="0 0 1300 470" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1300" height="470" fill="#ffffff"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start">Where the list of allowed IP addresses is kept, and what white_ip.list does</text><text x="40" y="86" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Needs authentication and white_ip.status=enable. The new text is for HugeGraph 1.8.0 and later.</text>
+<text x="44" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="start">backend</text>
+<text x="300" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="start">the list is kept in</text>
+<text x="640" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="start">a change by API reaches</text>
+<text x="960" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="start">after a restart</text>
+<rect x="24" y="150" width="1252" height="100" rx="10" fill="#f8fafc"/>
+<rect x="44" y="166" width="196" height="68" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="142.0" y="207.0" font-size="20" font-weight="700" fill="#0f172a" text-anchor="middle">HStore</text>
+<rect x="300" y="166" width="280" height="68" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="440.0" y="207.0" font-size="20" font-weight="700" fill="#067647" text-anchor="middle">PD, for all Servers</text>
+<rect x="640" y="166" width="260" height="68" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="770.0" y="194.0" font-size="20" font-weight="700" fill="#067647" text-anchor="middle">all Servers,</text><text x="770.0" y="220.0" font-size="20" font-weight="700" fill="#067647" text-anchor="middle">in about 5 s</text>
+<rect x="960" y="166" width="296" height="68" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="1108.0" y="207.0" font-size="20" font-weight="700" fill="#067647" text-anchor="middle">the list stays</text>
+<line x1="248" y1="200" x2="277.0" y2="200.0" stroke="#475569" stroke-width="3"/><polygon points="292,200 277.0,208.0 277.0,192.0" fill="#475569"/>
+<line x1="588" y1="200" x2="617.0" y2="200.0" stroke="#475569" stroke-width="3"/><polygon points="632,200 617.0,208.0 617.0,192.0" fill="#475569"/>
+<line x1="908" y1="200" x2="937.0" y2="200.0" stroke="#475569" stroke-width="3"/><polygon points="952,200 937.0,208.0 937.0,192.0" fill="#475569"/>
+<rect x="24" y="266" width="1252" height="100" rx="10" fill="#f8fafc"/>
+<rect x="44" y="282" width="196" height="68" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="142.0" y="310.0" font-size="20" font-weight="700" fill="#0f172a" text-anchor="middle">other</text><text x="142.0" y="336.0" font-size="20" font-weight="700" fill="#0f172a" text-anchor="middle">backends</text>
+<rect x="300" y="282" width="280" height="68" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="440.0" y="323.0" font-size="20" font-weight="700" fill="#0f172a" text-anchor="middle">memory of each Server</text>
+<rect x="640" y="282" width="260" height="68" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="770.0" y="323.0" font-size="20" font-weight="700" fill="#0f172a" text-anchor="middle">this Server only</text>
+<rect x="960" y="282" width="296" height="68" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="1108.0" y="323.0" font-size="20" font-weight="700" fill="#0f172a" text-anchor="middle">back to white_ip.list</text>
+<line x1="248" y1="316" x2="277.0" y2="316.0" stroke="#475569" stroke-width="3"/><polygon points="292,316 277.0,324.0 277.0,308.0" fill="#475569"/>
+<line x1="588" y1="316" x2="617.0" y2="316.0" stroke="#475569" stroke-width="3"/><polygon points="632,316 617.0,324.0 617.0,308.0" fill="#475569"/>
+<line x1="908" y1="316" x2="937.0" y2="316.0" stroke="#475569" stroke-width="3"/><polygon points="952,316 937.0,324.0 937.0,308.0" fill="#475569"/>
+<text x="300" y="406" font-size="20" font-weight="700" fill="#0f172a" text-anchor="start">white_ip.list=10.0.0.1,10.0.0.2</text>
+<text x="640" y="406" font-size="20" font-weight="400" fill="#475569" text-anchor="start">The list a Server starts with. Not used with HStore.</text>
+<text x="300" y="440" font-size="20" font-weight="700" fill="#0f172a" text-anchor="start">auth.remote_url</text>
+<text x="640" y="440" font-size="20" font-weight="400" fill="#475569" text-anchor="start">If it is set, the list of the auth Server applies.</text>
+</svg>
