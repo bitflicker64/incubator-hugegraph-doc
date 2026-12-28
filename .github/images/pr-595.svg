@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="608" viewBox="0 0 1300 608" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1300" height="608" fill="#ffffff"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start">A signed 1.8.0 release candidate must have all 8 archives</text><text x="40" y="86" font-size="20" font-weight="400" fill="#475569" text-anchor="start">What dist/validate-release.sh accepts</text>
+<text x="215" y="134" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle">Server</text>
+<text x="215" y="160" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">source</text>
+<text x="354" y="134" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle">Server</text>
+<text x="354" y="160" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">binary</text>
+<text x="493" y="134" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle">Toolchain</text>
+<text x="493" y="160" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">source</text>
+<text x="632" y="134" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle">Toolchain</text>
+<text x="632" y="160" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">binary</text>
+<text x="771" y="134" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle">AI</text>
+<text x="771" y="160" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">source</text>
+<text x="910" y="134" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle">Computer</text>
+<text x="910" y="160" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">source</text>
+<text x="1049" y="134" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle">Vermeer</text>
+<text x="1049" y="160" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">amd64</text>
+<text x="1188" y="134" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle">Vermeer</text>
+<text x="1188" y="160" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">arm64</text>
+<rect x="24" y="176" width="1252" height="100" rx="10" fill="#f8fafc"/>
+<text x="44" y="234" font-size="24" font-weight="700" fill="#b42318" text-anchor="start">Before</text>
+<rect x="150" y="198" width="130" height="56" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="215.0" y="232.3" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="289" y="198" width="130" height="56" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="354.0" y="232.3" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="428" y="198" width="130" height="56" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="493.0" y="232.3" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="567" y="198" width="130" height="56" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="632.0" y="232.3" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="706" y="198" width="130" height="56" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="771.0" y="232.3" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle">optional</text>
+<rect x="845" y="198" width="130" height="56" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="910.0" y="232.3" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle">optional</text>
+<rect x="984" y="198" width="130" height="56" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="1049.0" y="232.3" font-size="18" font-weight="600" fill="#b42318" text-anchor="middle">not allowed</text>
+<rect x="1123" y="198" width="130" height="56" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="1188.0" y="232.3" font-size="18" font-weight="600" fill="#b42318" text-anchor="middle">not allowed</text>
+<rect x="24" y="292" width="1252" height="100" rx="10" fill="#f8fafc"/>
+<text x="44" y="350" font-size="24" font-weight="700" fill="#067647" text-anchor="start">After</text>
+<rect x="150" y="314" width="130" height="56" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="215.0" y="348.3" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="289" y="314" width="130" height="56" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="354.0" y="348.3" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="428" y="314" width="130" height="56" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="493.0" y="348.3" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="567" y="314" width="130" height="56" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="632.0" y="348.3" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="706" y="314" width="130" height="56" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="771.0" y="348.3" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="845" y="314" width="130" height="56" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="910.0" y="348.3" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="984" y="314" width="130" height="56" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="1049.0" y="348.3" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="1123" y="314" width="130" height="56" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="1188.0" y="348.3" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<text x="40" y="440" font-size="22" font-weight="700" fill="#0f172a" text-anchor="start">New checks</text>
+<rect x="150" y="460" width="540" height="84" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="420.0" y="496.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">both Vermeer archives: Linux programs for the</text><text x="420.0" y="522.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">right CPU, start script, config and licenses</text>
+<rect x="706" y="460" width="547" height="84" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="979.5" y="496.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">Computer source: contains Vermeer</text><text x="979.5" y="522.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">with the version of the release</text>
+<text x="40" y="584" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Unsigned rehearsal: 4 archives are enough. With --with-vermeer it needs all 8.</text>
+</svg>
