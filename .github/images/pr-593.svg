@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="570" viewBox="0 0 1300 570" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1300" height="570" fill="#ffffff"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start">The page now says who can use which user API</text><text x="40" y="86" font-size="20" font-weight="400" fill="#475569" text-anchor="start">PD mode. The SPACE role counts for the graphspace in the request path.</text>
+<text x="459.0" y="132" font-size="20" font-weight="700" fill="#0f172a" text-anchor="middle">admin, ADMIN role</text>
+<text x="789.0" y="132" font-size="20" font-weight="700" fill="#0f172a" text-anchor="middle">SPACE role</text>
+<text x="1108.0" y="132" font-size="20" font-weight="700" fill="#0f172a" text-anchor="middle">any other user</text>
+<rect x="24" y="146" width="1252" height="364" rx="10" fill="#f8fafc"/>
+<text x="44" y="192" font-size="20" font-weight="600" fill="#0f172a" text-anchor="start">Create a user</text>
+<rect x="300" y="160" width="318" height="48" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="459.0" y="191.0" font-size="20" font-weight="400" fill="#067647" text-anchor="middle">yes</text>
+<rect x="630" y="160" width="318" height="48" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="789.0" y="191.0" font-size="20" font-weight="400" fill="#067647" text-anchor="middle">yes</text>
+<rect x="960" y="160" width="296" height="48" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="1108.0" y="191.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">no (403)</text>
+<text x="44" y="249" font-size="20" font-weight="600" fill="#0f172a" text-anchor="start">Change a user</text>
+<rect x="300" y="217" width="318" height="48" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="459.0" y="248.0" font-size="20" font-weight="400" fill="#067647" text-anchor="middle">every user</text>
+<rect x="630" y="217" width="626" height="48" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="943.0" y="248.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">only their own account</text>
+<text x="44" y="306" font-size="20" font-weight="600" fill="#0f172a" text-anchor="start">Delete a user</text>
+<rect x="300" y="274" width="318" height="48" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="459.0" y="305.0" font-size="20" font-weight="400" fill="#067647" text-anchor="middle">yes, but not admin</text>
+<rect x="630" y="274" width="626" height="48" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="943.0" y="305.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">no</text>
+<text x="44" y="363" font-size="20" font-weight="600" fill="#0f172a" text-anchor="start">List users</text>
+<rect x="300" y="331" width="318" height="48" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="459.0" y="362.0" font-size="20" font-weight="400" fill="#067647" text-anchor="middle">every user</text>
+<rect x="630" y="331" width="626" height="48" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="943.0" y="362.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">users they can read</text>
+<text x="44" y="420" font-size="20" font-weight="600" fill="#0f172a" text-anchor="start">Get by ID, roles</text>
+<rect x="300" y="388" width="318" height="48" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="459.0" y="419.0" font-size="20" font-weight="400" fill="#067647" text-anchor="middle">every user</text>
+<rect x="630" y="388" width="626" height="48" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="943.0" y="419.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">themselves and users they can read</text>
+<text x="44" y="477" font-size="20" font-weight="600" fill="#0f172a" text-anchor="start">Get by name</text>
+<rect x="300" y="445" width="318" height="48" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="459.0" y="476.0" font-size="20" font-weight="400" fill="#067647" text-anchor="middle">every user</text>
+<rect x="630" y="445" width="318" height="48" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="789.0" y="476.0" font-size="20" font-weight="400" fill="#067647" text-anchor="middle">every user</text>
+<rect x="960" y="445" width="296" height="48" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="1108.0" y="476.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">same as by ID</text>
+<text x="40" y="544" font-size="20" font-weight="400" fill="#475569" text-anchor="start">The page also says which users a caller can read. In standalone mode only admin can create users.</text>
+</svg>
