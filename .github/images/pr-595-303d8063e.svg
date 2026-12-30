@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="868" viewBox="0 0 1300 868" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1300" height="868" fill="#ffffff"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start">Four archives are always required, the others follow the vote</text>
+<text x="40" y="86" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Which archives dist/validate-release.sh accepts in a release candidate</text>
+<text x="215" y="134" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle">Server</text>
+<text x="215" y="160" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">source</text>
+<text x="354" y="134" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle">Toolchain</text>
+<text x="354" y="160" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">source</text>
+<text x="493" y="134" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle">Server</text>
+<text x="493" y="160" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">binary</text>
+<text x="632" y="134" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle">Toolchain</text>
+<text x="632" y="160" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">binary</text>
+<text x="771" y="134" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle">AI</text>
+<text x="771" y="160" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">source</text>
+<text x="910" y="134" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle">Computer</text>
+<text x="910" y="160" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">source</text>
+<text x="1049" y="134" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle">Vermeer</text>
+<text x="1049" y="160" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">linux-amd64</text>
+<text x="1188" y="134" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle">Vermeer</text>
+<text x="1188" y="160" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">linux-arm64</text>
+<rect x="24" y="176" width="1252" height="88" rx="10" fill="#f8fafc"/>
+<text x="40" y="214" font-size="24" font-weight="700" fill="#0f172a" text-anchor="start">Before</text>
+<text x="40" y="240" font-size="18" font-weight="400" fill="#475569" text-anchor="start">master</text>
+<rect x="150" y="194" width="130" height="52" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/>
+<text x="215" y="227" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="289" y="194" width="130" height="52" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/>
+<text x="354" y="227" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="428" y="194" width="130" height="52" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/>
+<text x="493" y="227" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="567" y="194" width="130" height="52" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/>
+<text x="632" y="227" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="706" y="194" width="130" height="52" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="771" y="227" font-size="18" font-weight="600" fill="#92400e" text-anchor="middle">if present</text>
+<rect x="845" y="194" width="130" height="52" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="910" y="227" font-size="18" font-weight="600" fill="#92400e" text-anchor="middle">if present</text>
+<rect x="984" y="194" width="130" height="52" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/>
+<text x="1049" y="227" font-size="18" font-weight="600" fill="#b42318" text-anchor="middle">refused</text>
+<rect x="1123" y="194" width="130" height="52" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/>
+<text x="1188" y="227" font-size="18" font-weight="600" fill="#b42318" text-anchor="middle">refused</text>
+<rect x="24" y="280" width="1252" height="134" rx="10" fill="#f8fafc"/>
+<text x="40" y="318" font-size="24" font-weight="700" fill="#0f172a" text-anchor="start">Now</text>
+<text x="40" y="344" font-size="18" font-weight="400" fill="#475569" text-anchor="start">no option</text>
+<rect x="150" y="298" width="130" height="52" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/>
+<text x="215" y="331" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="289" y="298" width="130" height="52" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/>
+<text x="354" y="331" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="428" y="298" width="130" height="52" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/>
+<text x="493" y="331" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="567" y="298" width="130" height="52" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/>
+<text x="632" y="331" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="706" y="298" width="130" height="52" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="771" y="331" font-size="18" font-weight="600" fill="#92400e" text-anchor="middle">if present</text>
+<rect x="845" y="298" width="130" height="52" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="910" y="331" font-size="18" font-weight="600" fill="#92400e" text-anchor="middle">if present</text>
+<rect x="984" y="298" width="130" height="52" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="1049" y="331" font-size="18" font-weight="600" fill="#92400e" text-anchor="middle">if present</text>
+<rect x="1123" y="298" width="130" height="52" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="1188" y="331" font-size="18" font-weight="600" fill="#92400e" text-anchor="middle">if present</text>
+<path d="M845 358 V370 H1253 V358" fill="none" stroke="#475569" stroke-width="2"/>
+<text x="1049.0" y="392" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle">one Vermeer archive needs all three</text>
+<rect x="24" y="430" width="1252" height="164" rx="10" fill="#f8fafc"/>
+<text x="40" y="468" font-size="24" font-weight="700" fill="#0f172a" text-anchor="start">Now</text>
+<text x="40" y="494" font-size="18" font-weight="400" fill="#475569" text-anchor="start">options</text>
+<rect x="150" y="448" width="130" height="52" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/>
+<text x="215" y="481" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="289" y="448" width="130" height="52" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/>
+<text x="354" y="481" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="428" y="448" width="130" height="52" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/>
+<text x="493" y="481" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="567" y="448" width="130" height="52" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/>
+<text x="632" y="481" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="706" y="448" width="130" height="52" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/>
+<text x="771" y="481" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="845" y="448" width="130" height="52" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/>
+<text x="910" y="481" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="984" y="448" width="130" height="52" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/>
+<text x="1049" y="481" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<rect x="1123" y="448" width="130" height="52" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/>
+<text x="1188" y="481" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">required</text>
+<text x="771" y="522" font-size="18" font-weight="400" fill="#0f172a" text-anchor="middle">--with-ai</text>
+<text x="910" y="522" font-size="18" font-weight="400" fill="#0f172a" text-anchor="middle">--with-computer</text>
+<path d="M845 538 V550 H1253 V538" fill="none" stroke="#475569" stroke-width="2"/>
+<text x="1049.0" y="572" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle">--with-vermeer</text>
+<rect x="24" y="614" width="1252" height="84" rx="8" fill="#ffffff" stroke="#92400e" stroke-width="2"/>
+<text x="44" y="648" font-size="20" font-weight="600" fill="#0f172a" text-anchor="start">With no option, the script does not notice if AI, Computer or both Vermeer archives are missing.</text>
+<text x="44" y="678" font-size="20" font-weight="400" fill="#0f172a" text-anchor="start">If all eight archives ship, use --with-ai --with-vermeer. Unsigned runs check Vermeer only with --with-vermeer.</text>
+<rect x="24" y="722" width="280" height="52" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="164" y="755" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">Vote e-mail: list of archives</text>
+<rect x="24" y="792" width="280" height="52" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="164" y="825" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">SVN or local directory</text>
+<rect x="520" y="722" width="270" height="122" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="655" y="776" font-size="22" font-weight="700" fill="#0f172a" text-anchor="middle">validate-release.sh</text>
+<text x="655" y="806" font-size="20" font-weight="400" fill="#475569" text-anchor="middle">chooses the archives</text>
+<rect x="936" y="722" width="340" height="122" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="1106" y="756" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle">Each archive is checked</text>
+<text x="1106" y="786" font-size="20" font-weight="400" fill="#475569" text-anchor="middle">SHA512, signature (signed runs),</text>
+<text x="1106" y="814" font-size="20" font-weight="400" fill="#475569" text-anchor="middle">content, license, version</text>
+<line x1="304" y1="748" x2="508" y2="748" stroke="#475569" stroke-width="2"/>
+<polygon points="520,748 506,741 506,755" fill="#475569"/>
+<text x="408" y="738" font-size="18" font-weight="400" fill="#0f172a" text-anchor="middle">--with-... options</text>
+<line x1="304" y1="818" x2="508" y2="818" stroke="#475569" stroke-width="2"/>
+<polygon points="520,818 506,811 506,825" fill="#475569"/>
+<text x="408" y="808" font-size="18" font-weight="400" fill="#0f172a" text-anchor="middle">archives, .sha512, .asc</text>
+<line x1="790" y1="783" x2="924" y2="783" stroke="#475569" stroke-width="2"/>
+<polygon points="936,783 922,776 922,790" fill="#475569"/>
+<text x="857" y="773" font-size="18" font-weight="400" fill="#0f172a" text-anchor="middle">archives</text>
+</svg>
